@@ -1,0 +1,31 @@
+<svg width="128" height="128" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Solid Black Background Circle (High contrast for light theme) -->
+  <circle cx="50" cy="50" r="48" fill="#09090B" />
+  
+  <!-- Crisp Solid White Vector Logo -->
+  <path d="M50 8L52.8 17.2L62 20L52.8 22.8L50 32L47.2 22.8L38 20L47.2 17.2L50 8Z" fill="#FFFFFF" />
+  
+  <!-- Left Tilted Card -->
+  <g transform="rotate(-14 36 60)">
+    <rect x="20" y="26" width="32" height="50" rx="5" stroke="#FFFFFF" stroke-width="2.4" fill="none" opacity="0.75"/>
+    <circle cx="36" cy="51" r="3.5" stroke="#FFFFFF" stroke-width="1.2" opacity="0.65"/>
+  </g>
+  
+  <!-- Right Tilted Card -->
+  <g transform="rotate(14 64 60)">
+    <rect x="48" y="26" width="32" height="50" rx="5" stroke="#FFFFFF" stroke-width="2.4" fill="none" opacity="0.75"/>
+    <circle cx="64" cy="51" r="3.5" stroke="#FFFFFF" stroke-width="1.2" opacity="0.65"/>
+  </g>
+  
+  <!-- Center Primary Card -->
+  <g>
+    <rect x="34" y="22" width="32" height="52" rx="5" stroke="#FFFFFF" stroke-width="2.8" fill="#FFFFFF" fill-opacity="0.12"/>
+    <rect x="38" y="26" width="24" height="44" rx="3" stroke="#FFFFFF" stroke-width="1.2" opacity="0.6"/>
+    <circle cx="50" cy="48" r="6.5" stroke="#FFFFFF" stroke-width="1.8"/>
+    <path d="M50 43V53M45 48H55" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="50" cy="48" r="1.8" fill="#FFFFFF"/>
+  </g>
+  
+  <!-- Lunar Cradle Arc -->
+  <path d="M34 81C43 86.5 57 86.5 66 81C58 83.8 42 83.8 34 81Z" fill="#FFFFFF" />
+</svg>
